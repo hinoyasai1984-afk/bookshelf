@@ -5,6 +5,16 @@
  */
 const books = [
   {
+    id: "api-rp-book",
+    title: "API RP 580・581",
+    subtitle: "リスクベース検査の誕生と進化",
+    url: "https://hinoyasai1984-afk.github.io/api-rp-book/",
+    category: "技術書",
+    description: "1960〜90年代の重大事故急増から生まれたRBI(リスクベース検査)規格API RP 580・581の誕生と改訂の歴史(1996年581初版〜2025年第4版と業界論争)、日本国内のJSME S CA1という並行発展までを10章で読む。",
+    color: "#1F5C86",
+    colorDark: "#6FB4E0"
+  },
+  {
     id: "rcm-primer",
     title: "信頼性中心保全(RCM)入門",
     subtitle: "故障物理と根本原因から保全を考える",
