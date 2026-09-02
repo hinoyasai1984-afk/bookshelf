@@ -103,6 +103,16 @@ const books = [
     description: "IBM ILOG CPLEX Optimization Studioの製品利用のエントリーポイント。インストール・OPL(.mod/.dat)・IDE実行・コマンドライン(oplrun)・CPLEX Interactive Optimizer・Python API(docplex)・CP Optimizer入門・infeasibleの診断とパラメータチューニングの基礎までを、実コマンドとアウトプット例つきで13章にまとめる。",
     color: "#2B6E4F",
     colorDark: "#74CC9C"
+  },
+  {
+    id: "centum-vp-book",
+    title: "CENTUM VP読本",
+    subtitle: "分散制御システムという発明、50年の進化",
+    url: "https://hinoyasai1984-afk.github.io/centum-vp-book/",
+    category: "技術書",
+    description: "横河電機が1975年に世界初のDCS(分散制御システム)として発表したCENTUMの誕生から、CENTUM VPのシステムアーキテクチャ(HIS・FCS・Vnet/IP)、サイバーセキュリティ対応、OpreXブランド戦略、誕生50周年の2025年発売Release 7(操業の自律化)、業界導入実績までを10章で読む。",
+    color: "#1B7A72",
+    colorDark: "#4FC4B8"
   }
 ];
 
