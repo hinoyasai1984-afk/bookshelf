@@ -113,6 +113,16 @@ const books = [
     description: "横河電機が1975年に世界初のDCS(分散制御システム)として発表したCENTUMの誕生から、CENTUM VPのシステムアーキテクチャ(HIS・FCS・Vnet/IP)、サイバーセキュリティ対応、OpreXブランド戦略、誕生50周年の2025年発売Release 7(操業の自律化)、業界導入実績までを10章で読む。",
     color: "#1B7A72",
     colorDark: "#4FC4B8"
+  },
+  {
+    id: "kant-book",
+    title: "純粋理性批判 読解ノート",
+    subtitle: "理性はどこまで届くか",
+    url: "https://hinoyasai1984-afk.github.io/kant-book/",
+    category: "思想史",
+    description: "カント『純粋理性批判』(1781/1787年)を、コペルニクス的転回・超越論的感性論(空間と時間)・分析論(カテゴリーと図式論)・弁証論(誤謬推理・二律背反・神の存在論証批判)という骨格に沿って、三批判書の体系への展望までを12章で読む。",
+    color: "#1D3F72",
+    colorDark: "#6E9BD8"
   }
 ];
 
