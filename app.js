@@ -5,6 +5,16 @@
  */
 const books = [
   {
+    id: "yuho-book",
+    title: "喩えの技法",
+    subtitle: "文学的表現における喩法の類型と実例",
+    url: "https://hinoyasai1984-afk.github.io/yuho-book/",
+    category: "文学",
+    description: "直喩・隠喩・擬人法・換喩・提喩・諷喩(寓喩)・引喩・声喩(オノマトペ)・見立てまで、喩法の類型を『平家物語』『方丈記』から漱石・川端・賢治・中也までの実例で読み解く。練習問題付きの12章。",
+    color: "#B2452C",
+    colorDark: "#E58A6F"
+  },
+  {
     id: "api-rp-book",
     title: "API RP 580・581",
     subtitle: "リスクベース検査の誕生と進化",
