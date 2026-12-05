@@ -5,6 +5,16 @@
  */
 const books = [
   {
+    id: "markets-linkage-book",
+    title: "金利・為替・株・債券のつながり",
+    subtitle: "相関を生むドライバーを読む",
+    url: "https://hinoyasai1984-afk.github.io/markets-linkage-book/",
+    category: "経済",
+    description: "金利・債券・為替・株式の4つの市場がどう連動し、その相関が何によって生まれ、どんなときに崩れるのかを学ぶ。円安が日経平均をどれだけ押し上げているかのデータ分析と、2027年に向けたアナリストの見通し・リスク認識、確認問題・用語ミニ辞典付き。",
+    color: "#233B6E",
+    colorDark: "#E0AC55"
+  },
+  {
     id: "yuho-book",
     title: "喩えの技法",
     subtitle: "文学的表現における喩法の類型と実例",
