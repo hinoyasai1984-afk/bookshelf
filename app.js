@@ -5,6 +5,16 @@
  */
 const books = [
   {
+    id: "german-reich-book",
+    title: "ドイツ帝国史",
+    subtitle: "神聖ローマ帝国から第三帝国まで",
+    url: "https://hinoyasai1984-afk.github.io/german-reich-book/",
+    category: "歴史",
+    description: "「ライヒ」と呼ばれた三つの帝国の千年史。オットー大帝の戴冠、叙任権闘争、金印勅書、宗教改革と三十年戦争、帝国の解散から、ビスマルクのドイツ帝国と第一次世界大戦、ヴァイマル共和国、第三帝国の成立と崩壊までを15章で読む。三つの帝国の比較・年表・確認問題・用語ミニ辞典付き。",
+    color: "#3E5568",
+    colorDark: "#D7B06A"
+  },
+  {
     id: "markets-linkage-book",
     title: "金利・為替・株・債券のつながり",
     subtitle: "相関を生むドライバーを読む",
