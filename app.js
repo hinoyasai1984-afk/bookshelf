@@ -5,6 +5,16 @@
  */
 const books = [
   {
+    id: "ibm-confluent-book",
+    title: "IBM Confluent 入門",
+    subtitle: "リアルタイムデータで企業のAIを動かす",
+    url: "https://hinoyasai1984-afk.github.io/ibm-confluent-book/",
+    category: "IT",
+    description: "IBMが2026年3月に買収を完了したデータストリーミング基盤Confluentを、買収の背景とお客様の課題(営業)、Kafkaの基礎・製品構成・AIエージェント連携・IBM製品との統合(技術)、BMW・Citizens Bank・JR東日本などの公開事例、EAM・MES・保全資材をつなぐ製造業向けユースケース設計まで16章で読む。公開情報ベースの学習ノート。スライド付録付き。",
+    color: "#3B5A8C",
+    colorDark: "#D9B45E"
+  },
+  {
     id: "german-reich-book",
     title: "ドイツ帝国史",
     subtitle: "神聖ローマ帝国から第三帝国まで",
